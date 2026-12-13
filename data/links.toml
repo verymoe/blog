@@ -156,6 +156,12 @@ description = "一个记录自己随想的地方"
 website = "https://thelia.site"
 image = "https://thelia.site/wp-content/uploads/2025/08/cropped-oc头像.jpg"
 
+[[links]]
+title = "喵二"
+description = "缘，妙不可言"
+website = "https://www.miaoer.net/"
+image = "https://assets.moedev.cn/blog/photo/images/2026/avatar.webp!webp"
+
 # 失联友链
 [[lost_links]]
 title = "Fankes"
