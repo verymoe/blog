@@ -40,7 +40,7 @@ Ciallo～(∠·ω< )⌒★ 你好呀！
 
 ### 一些可以找到我的地方
 
-[Shiro](https://x.com/verymoes)  [Shiro](https://t.me/verymoes) [Shiro](https://github.com/verymoe) [shiro@332.email](mailto:shiro@332.email) [shiro@tute.edu.cn](mailto:shiro@tute.edu.cn)
+[Shiro](https://x.com/verymoes)  [Shiro](https://t.me/verymoes) [Shiro](https://github.com/verymoe) [shiro@332.email](mailto:shiro@332.email)
 
 
 ## 网名和头像
